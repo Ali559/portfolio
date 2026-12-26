@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { SiteShell } from '@/components/layout/SiteShell'
 import { contactLinks } from '@/data/content'
-import { bricolage, notoArabic } from '@/lib/fonts'
+import { bricolage, bahijJanna } from '@/lib/fonts'
 import { LocaleProvider } from '@/lib/locale'
 import { siteUrl } from '@/lib/site'
 
@@ -108,7 +108,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${bricolage.variable} ${notoArabic.variable}`}
+      className={`${bricolage.variable} ${bahijJanna.variable}`}
     >
       <head>
         <script

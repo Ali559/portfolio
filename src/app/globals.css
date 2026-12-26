@@ -38,7 +38,7 @@
   --band: var(--ink);
   --on-band: var(--paper);
   --on-band-muted: #b9b2dc;
-  --font-sans: var(--font-bricolage), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-arabic), var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-sans);
   --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --radius: 0.75rem;
@@ -135,7 +135,7 @@
   html {
     font-size: 106.25%;
   }
-  /* Noto Sans Arabic has a smaller x-height than Bricolage; scale the page
+  /* Bahij Janna has a smaller x-height than Bricolage; scale the page
      up slightly in Sorani so both languages read at the same size. */
   html[lang='ckb'] {
     font-size: 114%;
